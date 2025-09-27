@@ -1,0 +1,10 @@
+{
+  "name": "vector-api",
+  "version": "1.0.0",
+  "main": "api/vectorize.js",
+  "license": "MIT",
+  "dependencies": {
+    "potrace": "^2.1.0",
+    "imagetracerjs": "^1.2.6"
+  }
+}
